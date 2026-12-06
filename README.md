@@ -1,7 +1,7 @@
 # Jose Gabriel Orosco Jiménez
 
 **Riesgo Financiero y Ciencia de Datos | Innovación Financiera | Economía**
-Bogotá, Colombia · Español (nativo) · Inglés (B2) · [LinkedIn](https://www.linkedin.com/in/jose-gabriel-orosco0386/)
+Bogotá, Colombia · Español (nativo) · Inglés (B1) · [LinkedIn](https://www.linkedin.com/in/jose-gabriel-orosco0386/)
 
 Construyo modelos y dirijo iniciativas financieras con datos y análisis cuantitativo, de principio a fin. En Bold.co lidero el esquema regulatorio, el visto bueno de los reportes y los controles de cartera y portafolio, y gestiono el backtesting de los modelos de provisiones bajo SFC, NIIF 9 y SIAR; con esos controles, un cierre que tomaba una semana se hace en un día. En KPMG validé modelos de riesgo financiero y de derivados con código propio, y trabajé en liquidez y ALM, riesgo operacional, SARLAFT, riesgo tecnológico y apetito al riesgo. Fundé y dirigí Axioma Capital & Credit y presidí Colombia Risk, orquestando equipos, iniciativas y procesos. Soy economista y profesional en Innovación y Economía de Datos, y desde 2022 sostengo una agenda propia de investigación sobre cómo medir y anticipar el riesgo financiero en Colombia.
 
