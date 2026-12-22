@@ -1,11 +1,26 @@
 # Jose Gabriel Orosco Jiménez
 
-**Riesgo Financiero y Ciencia de Datos | Innovación Financiera | Economía**
+**Experto en Riesgo Financiero: crédito, validación de modelos y regulación | Ciencia de Datos | Innovación Financiera | Economía**
 Bogotá, Colombia · Español (nativo) · Inglés (B1) · [LinkedIn](https://www.linkedin.com/in/jose-gabriel-orosco0386/)
 
 Construyo modelos y dirijo iniciativas financieras con datos y análisis cuantitativo, de principio a fin. En Bold.co lidero el esquema regulatorio, el visto bueno de los reportes y los controles de cartera y portafolio, y gestiono el backtesting de los modelos de provisiones bajo SFC, NIIF 9 y SIAR; con esos controles, un cierre que tomaba una semana se hace en un día. En KPMG validé modelos de riesgo financiero y de derivados con código propio, y trabajé en liquidez y ALM, riesgo operacional, SARLAFT, riesgo tecnológico y apetito al riesgo. Fundé y dirigí Axioma Capital & Credit y presidí Colombia Risk, orquestando equipos, iniciativas y procesos. Soy economista y profesional en Innovación y Economía de Datos, y desde 2022 sostengo una agenda propia de investigación sobre cómo medir y anticipar el riesgo financiero en Colombia.
 
 Este repositorio es la evidencia técnica de ese trabajo: proyectos con datos oficiales, código reproducible, pruebas automáticas y límites declarados.
+
+## Riesgo: qué resuelvo y dónde verlo
+
+Cada fila enlaza un trabajo de este repositorio con su resultado principal. Los cálculos parten de datos públicos oficiales y se pueden reproducir; los límites de cada uno están en su ficha.
+
+| Pregunta de riesgo | Resultado | Trabajo |
+|---|---|---|
+| **Deterioro de cartera.** ¿Qué explicó el ciclo de consumo de 2023–2024? | El ICV 90+ pasó de 2,30% a 4,77%. El alza vino de la calidad dentro de cada producto, no de la mezcla: libre inversión y tarjeta aportan el 81%. | [Estrés y apetito de riesgo](00-proyectos-insignia/01-riesgo-estres-consumo) |
+| **Alerta temprana.** ¿Qué señal se adelanta a la mora 90+? | La mora de 31–60 días de cada entidad, con un trimestre de ventaja (panel de 42 entidades, t = 6,9). | [Estrés y apetito de riesgo](00-proyectos-insignia/01-riesgo-estres-consumo) |
+| **Riesgo de modelo.** ¿El modelo de estrés sirve para fijar límites? | No: 8 hallazgos, 4 de severidad alta. El modelo remediado baja el error fuera de tiempo de 224 a 60 pb. | [Validación independiente](00-proyectos-insignia/02-validacion-modelo-satelite) |
+| **Provisiones NIIF 9.** ¿Qué permite medir la evidencia pública y qué exige una ECL? | Monitoreo de mora con 1.237 registros oficiales en 18 cortes conciliados, separado del motor de ECL, que requiere datos por contrato. | [IFRS 9 con evidencia pública](03-financial-risk/01-credit-risk/credit-risk-products/ifrs9-investigacion-cuantitativa) |
+| **Liquidez.** ¿Qué holgura reportaban las entidades vigiladas? | A diciembre de 2022, 44 entidades con IRL mediano de 213,1% y ninguna bajo el mínimo de 100%. | [IRL oficial de la SFC](03-financial-risk/03-market-liquidity-research/03-liquidez-estocastica/observed-sfc-irl) |
+| **Mercado.** ¿El VaR al 99% cubre los choques de tasa observados? | 2 excepciones frente a 2,14 esperadas en 214 días fuera de tiempo, sobre una exposición proxy al Tesoro a 10 años; la muestra es corta para concluir sobre la cola. | [Backtesting de Kupiec y Christoffersen](03-financial-risk/02-market-and-model-risk/backtesting-var-kupiec-christoffersen) |
+
+El recorrido completo por tipo de riesgo está en el [catálogo](CATALOGO.md#riesgo-financiero-por-tipo-de-riesgo).
 
 ## Áreas de interés
 

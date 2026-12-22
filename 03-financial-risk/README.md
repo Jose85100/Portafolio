@@ -2,6 +2,8 @@
 
 Crédito, mercado, liquidez, riesgo sistémico, IFRS 9 y stress testing integrado. Investigación y productos sujetos a validación empírica.
 
+**Para empezar:** [estrés y apetito de riesgo en consumo](../00-proyectos-insignia/01-riesgo-estres-consumo), [validación independiente de un modelo](../00-proyectos-insignia/02-validacion-modelo-satelite), [IFRS 9 con evidencia pública](01-credit-risk/credit-risk-products/ifrs9-investigacion-cuantitativa) y [VaR y Expected Shortfall](02-market-and-model-risk/var-es-tres-metodos). El [catálogo por tipo de riesgo](../CATALOGO.md#riesgo-financiero-por-tipo-de-riesgo) separa trabajos ejecutables y diseños.
+
 ## Estructura
 
 1. [Crédito](01-credit-risk/): [productos de crédito](01-credit-risk/credit-risk-products/) y [estrategia de cartera](01-credit-risk/credit-portfolio-strategy/): scoring, IFRS 9, cosechas, concentración, cópula, capital y apetito de riesgo. Incluye [fraude, anomalías y minimización de pérdida](01-credit-risk/fraud-and-anomaly-research/), con cuatro especialistas S1 y un motor S2 acotado a datos sintéticos.
@@ -48,7 +50,7 @@ Las variables observadas y los supuestos de cada ejercicio se distinguen en sus 
 
 ## Cobertura: regulación prudencial, gestión integral y continuidad
 
-**Competencia objetivo:** gestión integral de riesgos, capital y resiliencia: Basilea III y sus reformas finales (habitualmente denominadas Basilea IV), activos ponderados por riesgo (RWA), revisión supervisora (SREP), evaluación interna de suficiencia de capital y liquidez (ICAAP/ILAAP), ISO 31000, COSO ERM, continuidad del negocio (BCP) e indicadores clave de riesgo (KRIs).
+**Alcance temático:** gestión integral de riesgos, capital y resiliencia: Basilea III y sus reformas finales (habitualmente denominadas Basilea IV), activos ponderados por riesgo (RWA), revisión supervisora (SREP), evaluación interna de suficiencia de capital y liquidez (ICAAP/ILAAP), ISO 31000, COSO ERM, continuidad del negocio (BCP) e indicadores clave de riesgo (KRIs).
 
 Esta matriz amplía el alcance de investigación del portafolio. Las conexiones señalan proyectos relacionados; no acreditan implementaciones completas, certificaciones ni experiencia operativa con cada marco.
 

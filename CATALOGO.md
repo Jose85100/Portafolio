@@ -2,6 +2,20 @@
 
 Inventario completo de laboratorios, aplicaciones con datos observados y formas de reproducirlos. La presentación profesional y los trabajos principales están en el [README](README.md).
 
+## Riesgo financiero por tipo de riesgo
+
+Punto de entrada para quien revisa el portafolio desde riesgo. Separa lo que se puede ejecutar de los diseños metodológicos, que documentan formulación y plan de validación.
+
+| Tipo de riesgo | Trabajos ejecutables | Diseño y marco |
+|---|---|---|
+| Crédito: medición | [Pérdida esperada](03-financial-risk/01-credit-risk/credit-risk-products/perdida-esperada-pd-lgd-ead) · [Scorecard WoE/IV](03-financial-risk/01-credit-risk/credit-risk-products/scorecard-logistico-woe) · [Roll rates](03-financial-risk/01-credit-risk/credit-risk-products/matrices-de-transicion-roll-rates) · [Cosechas](03-financial-risk/01-credit-risk/credit-risk-products/analisis-de-cosechas-vintage) · [IFRS 9](03-financial-risk/01-credit-risk/credit-risk-products/ifrs9-investigacion-cuantitativa) | [Ciclo de crédito](03-financial-risk/01-credit-risk/credit-risk-platform/architecture/credit-lifecycle/README.md) · [SARC](03-financial-risk/08-regulatory-risk-systems/02-sarc-credit) |
+| Crédito: portafolio y apetito | [Estrés y apetito en consumo](00-proyectos-insignia/01-riesgo-estres-consumo) · [Concentración HHI](03-financial-risk/01-credit-risk/credit-portfolio-strategy/concentracion-hhi-cartera) · [Cópula de pérdidas](03-financial-risk/01-credit-risk/credit-portfolio-strategy/copula-gaussiana-perdidas) · [Vasicek](03-financial-risk/01-credit-risk/credit-portfolio-strategy/vasicek-perdida-no-esperada) · [RAROC](03-financial-risk/01-credit-risk/credit-portfolio-strategy/asignacion-de-capital-raroc) · [Monitor de límites](03-financial-risk/01-credit-risk/credit-portfolio-strategy/monitor-de-limites-de-apetito) | [Gobierno y ERM](03-financial-risk/05-enterprise-risk-advisory/01-erm-governance) |
+| Modelo y validación | [Validación independiente](00-proyectos-insignia/02-validacion-modelo-satelite) · [Gini, calibración y PSI](03-financial-risk/02-market-and-model-risk/validacion-de-modelo-psi-gini) | [KRIs y gobierno de modelos](03-financial-risk/08-regulatory-risk-systems/11-erm-kri-model-governance) |
+| Mercado | [VaR y ES](03-financial-risk/02-market-and-model-risk/var-es-tres-metodos) · [Backtesting](03-financial-risk/02-market-and-model-risk/backtesting-var-kupiec-christoffersen) · [GARCH](03-financial-risk/02-market-and-model-risk/garch-volatilidad-y-var) · [Estrés inverso](03-financial-risk/02-market-and-model-risk/pruebas-de-estres-escenarios) · [Motores C++17](04-quant-strategy-and-products/risk-engines) | [SARM](03-financial-risk/08-regulatory-risk-systems/03-sarm-market) |
+| Liquidez, ALM y capital | [IRL oficial SFC](03-financial-risk/03-market-liquidity-research/03-liquidez-estocastica/observed-sfc-irl) · [Laboratorio mercado-liquidez](03-financial-risk/03-market-liquidity-research/laboratorio-integrado) · [IRRBB con DTF](03-financial-risk/05-enterprise-risk-advisory/02-capital-alm/irrbb) | [Capital y ALM](03-financial-risk/05-enterprise-risk-advisory/02-capital-alm) · [ICAAP e ILAAP](03-financial-risk/08-regulatory-risk-systems/08-capital-rwa-icaap-ilaap) |
+| Fraude, operacional y cumplimiento | [Fraude y minimización de pérdida](03-financial-risk/01-credit-risk/fraud-and-anomaly-research) | [SARO](03-financial-risk/08-regulatory-risk-systems/05-saro-operational) · [SARLAFT](03-financial-risk/08-regulatory-risk-systems/09-sarlaft-financial-crime) · [SAGRILAFT](03-financial-risk/08-regulatory-risk-systems/13-sagrilaft) |
+| Corporativo y construcción | [Laboratorio de riesgo corporativo y de obra](03-financial-risk/07-financial-and-construction-risk-lab) | [Catálogo de modelos](03-financial-risk/07-financial-and-construction-risk-lab/MODEL_CATALOG.md) |
+
 ## Arquitectura de investigación
 
 La organización parte de la pregunta científica y el dominio, no de la herramienta. Consulta el [mapa de investigación y migración](RESEARCH_ARCHITECTURE.md) y la [matriz de madurez](PROJECT_MATURITY.md): un README o una propuesta no se presenta como producto terminado.
@@ -104,7 +118,7 @@ for p in 06-strategy-innovation-and-leadership/[0-9][0-9]-*; do python3 -m unitt
 cmake -S 04-quant-strategy-and-products/risk-engines -B build && cmake --build build && ctest --test-dir build
 ```
 
-La integración continua (`.github/workflows`) ejecuta los motores de decisión en Python 3.11–3.13 y compila la plataforma C++. Los notebooks modificados se ejecutan en cada PR; una regresión integral programada conserva notebooks ejecutados y un manifiesto de resultados como artefactos.
+La integración continua (`.github/workflows`) ejecuta los motores de decisión en Python 3.11–3.13 y compila la plataforma C++. Los notebooks modificados se ejecutan en cada PR; una regresión integral programada ejecuta todos, incluso si alguno falla, y conserva los notebooks y un manifiesto de resultados como artefactos.
 
 ## Fuentes y alcance de la evidencia
 
