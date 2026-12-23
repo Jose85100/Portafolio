@@ -11,7 +11,7 @@ from pathlib import Path
 URL = 'https://cdn.cboe.com/api/global/delayed_quotes/options/SPY.json'
 out = Path(__file__).resolve().parent / 'output'
 out.mkdir(exist_ok=True)
-raw = subprocess.run(['curl', '--fail', '--silent', '--show-error', '--location', '--max-time', '60', URL], check=True, capture_output=True).stdout
+raw = subprocess.run(['curl', '--fail', '--silent', '--show-error', '--location', '--max-time', '60', URL], check=True, stdout=subprocess.PIPE).stdout
 payload = json.loads(raw)
 spot = float(payload['data']['current_price'])
 asof = payload['timestamp']

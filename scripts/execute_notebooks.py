@@ -1,10 +1,12 @@
 """Execute selected portfolio notebooks and retain their rendered outputs."""
 import argparse
 import json
+import sys
 from pathlib import Path
 
 import nbformat
 from nbclient import NotebookClient
+from nbclient.exceptions import CellExecutionError, CellTimeoutError, DeadKernelError
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -34,13 +36,22 @@ def main():
         target = destination / relative
         target.parent.mkdir(parents=True, exist_ok=True)
         notebook = nbformat.read(source, as_version=4)
-        NotebookClient(notebook, timeout=1800, kernel_name="python3",
-                       resources={"metadata": {"path": str(source.parent)}}).execute()
+        result = {"notebook": str(relative), "status": "passed"}
+        try:
+            NotebookClient(notebook, timeout=1800, kernel_name="python3",
+                           resources={"metadata": {"path": str(source.parent)}}).execute()
+        except (CellExecutionError, CellTimeoutError, DeadKernelError) as error:
+            # Keep going so one failure does not hide the state of the remaining notebooks.
+            result.update(status="failed", error=str(error))
+            print(f"FAILED {relative}\n{error}", file=sys.stderr, flush=True)
         nbformat.write(notebook, target)
-        artifact = str(target.relative_to(ROOT)) if target.is_relative_to(ROOT) else str(target)
-        results.append({"notebook": str(relative), "status": "passed", "artifact": artifact})
+        result["artifact"] = str(target.relative_to(ROOT)) if target.is_relative_to(ROOT) else str(target)
+        results.append(result)
     (destination / "results.json").write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(results, indent=2))
+    failed = [item["notebook"] for item in results if item["status"] == "failed"]
+    if failed:
+        raise SystemExit(f"{len(failed)} of {len(results)} notebooks failed:\n" + "\n".join(failed))
 
 
 if __name__ == "__main__":
