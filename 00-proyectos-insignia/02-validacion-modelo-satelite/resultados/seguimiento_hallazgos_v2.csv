@@ -1,0 +1,9 @@
+id,área,severidad,estado,evidencia
+H1,Desempeño,Alta,Cerrado,RMSE 73 pb frente a 224 de la versión 1 y 163 del paseo aleatorio.
+H2,Desempeño,Alta,Cerrado,"A 12 meses, 70 pb frente a 135 de la versión 1 y 103 del paseo aleatorio."
+H3,Estabilidad,Alta,Cerrado,"Signos económicos esperados en 90% de los 21 orígenes, con una especificación única."
+H4,Solidez conceptual,Media,Cerrado,"VIF máximo 1.2, frente a 12,1 en la versión 1."
+H5,Diagnóstico,Media,Abierto,Innovaciones aún autocorrelacionadas y no normales (Ljung-Box p = 2.5e-10); las mayores están en el periodo de alivios de 2020.
+H6,Escenarios,Alta,Cerrado,Pico severo de 6.58% frente al máximo observado de 4.77%.
+H7,Supuestos,Media,Mitigado,La pérdida severa se reporta como rango (3.8 a 6.2 billones); las LGD siguen siendo supuestas.
+H8,Supuestos,Baja,Mitigado,La capacidad de rotativo se marca como indicativa (R² 0.43).

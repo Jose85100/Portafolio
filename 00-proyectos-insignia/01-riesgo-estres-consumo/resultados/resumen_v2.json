@@ -1,0 +1,52 @@
+{
+  "fin_muestra": "2026-08",
+  "coeficientes": {
+    "const": -3.85347,
+    "tpm": 0.04604,
+    "crec": 0.01027,
+    "covid": -0.02491,
+    "phi": 0.92757
+  },
+  "pico_por_escenario": {
+    "Base": 0.03911,
+    "Adverso": 0.05066,
+    "Severo": 0.06577
+  },
+  "mes_pico": {
+    "Base": "2029-08",
+    "Adverso": "2029-01",
+    "Severo": "2029-01"
+  },
+  "estres_inverso_fraccion_ciclo": 0.388,
+  "perdida_billones": {
+    "Base": {
+      "LGD baja": 1.045,
+      "LGD central": 1.391,
+      "LGD alta": 1.737
+    },
+    "Adverso": {
+      "LGD baja": 2.208,
+      "LGD central": 2.936,
+      "LGD alta": 3.664
+    },
+    "Severo": {
+      "LGD baja": 3.763,
+      "LGD central": 4.999,
+      "LGD alta": 6.234
+    }
+  },
+  "estado_actual": {
+    "Libranza": "Ámbar",
+    "Libre inversión": "Verde",
+    "Tarjeta de crédito": "Verde",
+    "Vehículo": "Verde",
+    "Rotativo": "Verde"
+  },
+  "estado_en_base": {
+    "Libranza": "Rojo",
+    "Libre inversión": "Ámbar",
+    "Tarjeta de crédito": "Verde",
+    "Vehículo": "Ámbar",
+    "Rotativo": "Verde"
+  }
+}

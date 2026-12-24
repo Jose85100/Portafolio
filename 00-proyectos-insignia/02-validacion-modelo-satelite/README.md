@@ -10,7 +10,29 @@ solidez conceptual, desempeño fuera de muestra frente a retadores, estabilidad,
 escenarios y supuestos. El validador recalcula los datos sin el código del desarrollador y reestima en cada corte, incluida
 la selección de rezagos.
 
-## Dictamen
+## Segundo dictamen: versión 2 del modelo
+
+**Aprobado con condiciones para escenarios de estrés y límites de apetito; no apto para provisiones ni capital regulatorio.** El
+desarrollador respondió a la primera validación con una [versión 2](../01-riesgo-estres-consumo/notebook_v2.ipynb) y se
+[repitieron las pruebas](notebook_v2.ipynb) con los mismos cortes.
+
+| Prueba | Versión 1 | Paseo aleatorio | Versión 2 |
+|---|---|---|---|
+| Error fuera de tiempo desde 2022-06, 24 meses (pb) | 224 | 163 | 73 |
+| Error rodante a 12 meses (pb) | 135 | 103 | 70 |
+
+![Pronóstico condicional, versión 2](figuras/fuera_de_tiempo_v2.png)
+
+- **Cerrados:** los cuatro hallazgos altos (H1, H2, H3 y H6) y H4. **Mitigados:** H7 y H8. **Abierto:** H5, porque los errores siguen
+  autocorrelacionados, sobre todo por los alivios de 2020.
+- **Nuevos, de severidad media:** el pronóstico central se queda 23% por debajo del pico de 2024; el resultado depende del rezago de
+  12 meses, elegido conociendo ese ciclo; el severo extrapola la tasa de política fuera de la muestra.
+- **Condiciones:** usar la banda del 90% al fijar límites, congelar la especificación y seguir su error con datos nuevos.
+
+Desarrollo y validación los hizo el mismo autor, con código y estimadores separados. En una entidad debe validar un equipo
+independiente.
+
+## Primer dictamen
 
 **No aprobado para estrés de capital ni para fijar límites; aprobado con restricciones para monitoreo descriptivo.**
 Ocho hallazgos, cuatro de severidad alta:
@@ -45,3 +67,4 @@ es limitada) y deja la tasa de política con signo positivo. No resuelve la coli
 ## Archivos
 
 `validacion.py` (pruebas y retadores), `construir_notebook.py`, `resultados/hallazgos.csv`, `resultados/backtest_rmse_pb.csv`.
+Segunda validación: `validacion_v2.py`, `construir_notebook_v2.py`, `notebook_v2.ipynb` y los resultados con sufijo `_v2`.
