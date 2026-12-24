@@ -1,0 +1,7 @@
+dimensión,grupo,n,pd_media,impago_observado,intervenidos,impagos_captados,intervenidos_sin_impago
+Sexo,Hombres,2983,0.228,0.2353,0.3037,0.3989,0.2744
+Sexo,Mujeres,4517,0.2211,0.2119,0.2973,0.4357,0.2601
+Edad,30 a 39,2769,0.2076,0.2012,0.2911,0.4255,0.2572
+Edad,40 a 49,1641,0.2187,0.234,0.3059,0.4115,0.2737
+Edad,50 o más,710,0.2355,0.2521,0.3155,0.4246,0.2787
+Edad,Hasta 29,2380,0.2428,0.2265,0.3013,0.4193,0.2667

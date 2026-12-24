@@ -1,0 +1,37 @@
+{
+  "corte": 525,
+  "metricas": {
+    "desarrollo": {
+      "auc": 0.7553,
+      "gini": 0.5106,
+      "ks": 0.4062,
+      "pd_media": 0.2212,
+      "tasa_observada": 0.2212
+    },
+    "validación": {
+      "auc": 0.758,
+      "gini": 0.516,
+      "ks": 0.4185,
+      "pd_media": 0.2274,
+      "tasa_observada": 0.2212
+    },
+    "prueba": {
+      "auc": 0.7421,
+      "gini": 0.4841,
+      "ks": 0.3923,
+      "pd_media": 0.2239,
+      "tasa_observada": 0.2212
+    }
+  },
+  "valor_por_cliente": {
+    "No intervenir": 0.0,
+    "Intervenir a todos": 172.5,
+    "Corte de puntaje": 601.1,
+    "Pérdida esperada": 991.0
+  },
+  "dif_perdida_vs_corte_ic95": [
+    285.6,
+    389.5,
+    493.9
+  ]
+}

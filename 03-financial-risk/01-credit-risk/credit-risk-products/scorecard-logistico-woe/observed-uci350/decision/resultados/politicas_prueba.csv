@@ -1,0 +1,5 @@
+politica,intervenidos,impagos_captados,valor_por_cliente,ic_bajo,ic_alto
+No intervenir,0.0,0.0,0.0,0.0,0.0
+Intervenir a todos,1.0,1.0,172.5118,29.0806,316.4764
+Corte de puntaje,0.1399,0.399,601.1217,508.8804,697.1105
+Pérdida esperada,0.2999,0.4201,991.0288,851.9403,1129.0556
