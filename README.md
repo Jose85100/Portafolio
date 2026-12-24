@@ -9,13 +9,14 @@ Este repositorio es la evidencia técnica de ese trabajo: proyectos con datos of
 
 ## Riesgo: qué resuelvo y dónde verlo
 
-Cada fila enlaza un trabajo de este repositorio con su resultado principal. Los cálculos parten de datos públicos oficiales y se pueden reproducir; los límites de cada uno están en su ficha.
+Cada fila enlaza un trabajo de este repositorio con su resultado principal. Los cálculos parten de datos públicos y se pueden reproducir; los límites de cada uno están en su ficha.
 
 | Pregunta de riesgo | Resultado | Trabajo |
 |---|---|---|
 | **Deterioro de cartera.** ¿Qué explicó el ciclo de consumo de 2023–2024? | El ICV 90+ pasó de 2,30% a 4,77%. El alza vino de la calidad dentro de cada producto, no de la mezcla: libre inversión y tarjeta aportan el 81%. | [Estrés y apetito de riesgo](00-proyectos-insignia/01-riesgo-estres-consumo) |
 | **Alerta temprana.** ¿Qué señal se adelanta a la mora 90+? | La mora de 31–60 días de cada entidad, con un trimestre de ventaja (panel de 42 entidades, t = 6,9). | [Estrés y apetito de riesgo](00-proyectos-insignia/01-riesgo-estres-consumo) |
 | **Riesgo de modelo.** ¿El modelo de estrés sirve para fijar límites? | No: 8 hallazgos, 4 de severidad alta. El modelo remediado baja el error fuera de tiempo de 224 a 60 pb. | [Validación independiente](00-proyectos-insignia/02-validacion-modelo-satelite) |
+| **Intervención temprana.** ¿Basta un corte de puntaje para decidir a quién contactar? | No: priorizar por pérdida esperada vale 65% más que el mejor corte en 7.500 clientes de prueba, bajo supuestos declarados de costo y efectividad (tarjetas de Taiwán, 2005). | [Del scorecard a la decisión](03-financial-risk/01-credit-risk/credit-risk-products/scorecard-logistico-woe/observed-uci350/decision) |
 | **Provisiones NIIF 9.** ¿Qué permite medir la evidencia pública y qué exige una ECL? | Monitoreo de mora con 1.237 registros oficiales en 18 cortes conciliados, separado del motor de ECL, que requiere datos por contrato. | [IFRS 9 con evidencia pública](03-financial-risk/01-credit-risk/credit-risk-products/ifrs9-investigacion-cuantitativa) |
 | **Liquidez.** ¿Qué holgura reportaban las entidades vigiladas? | A diciembre de 2022, 44 entidades con IRL mediano de 213,1% y ninguna bajo el mínimo de 100%. | [IRL oficial de la SFC](03-financial-risk/03-market-liquidity-research/03-liquidez-estocastica/observed-sfc-irl) |
 | **Mercado.** ¿El VaR al 99% cubre los choques de tasa observados? | 2 excepciones frente a 2,14 esperadas en 214 días fuera de tiempo, sobre una exposición proxy al Tesoro a 10 años; la muestra es corta para concluir sobre la cola. | [Backtesting de Kupiec y Christoffersen](03-financial-risk/02-market-and-model-risk/backtesting-var-kupiec-christoffersen) |
