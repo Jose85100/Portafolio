@@ -1,0 +1,30 @@
+{
+  "dictamen": "Aprobado con condiciones para escenarios de estrés y límites de apetito; no apto para provisiones ni capital regulatorio",
+  "altos_abiertos": 0,
+  "seguimiento": {
+    "H1": "Cerrado",
+    "H2": "Cerrado",
+    "H3": "Cerrado",
+    "H4": "Cerrado",
+    "H5": "Abierto",
+    "H6": "Cerrado",
+    "H7": "Mitigado",
+    "H8": "Mitigado"
+  },
+  "nuevos": 3,
+  "rmse_fuera_de_tiempo_pb": {
+    "desarrollador": 223.9,
+    "version_2": 73.4,
+    "paseo_aleatorio": 162.8
+  },
+  "sesgo_pico": -0.229,
+  "rmse_rodante_12m_pb": {
+    "ar1": 109.6,
+    "desarrollador": 135.1,
+    "estatico": 107.4,
+    "paseo_aleatorio": 103.0,
+    "version_2": 70.1
+  },
+  "cobertura_banda_90": 0.929,
+  "signos_ok": 0.905
+}
