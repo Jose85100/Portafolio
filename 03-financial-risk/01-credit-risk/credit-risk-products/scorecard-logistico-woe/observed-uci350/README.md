@@ -2,6 +2,8 @@
 
 Este companion utiliza el conjunto **Default of Credit Card Clients**, con 30.000 registros históricos de tarjetas de Taiwán y una etiqueta de impago del mes siguiente. El caso evalúa un scorecard sobre una partición aleatoria de clientes del mismo periodo; no es una evaluación fuera de tiempo, un score de originación ni evidencia de desempeño en Colombia.
 
+El caso [del scorecard a la decisión](decision/README.md) usa estos mismos datos para elegir a qué clientes intervenir.
+
 - **Fuente:** I-Cheng Yeh (2009), [UCI Machine Learning Repository](https://doi.org/10.24432/C55S3H). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); atribución al autor y repositorio.
 - **Descarga oficial:** `https://archive.ics.uci.edu/static/public/350/default+of+credit+card+clients.zip`; consultada el 12 de noviembre de 2026. Archivo XLS incluido sin modificar.
 - **SHA-256 XLS:** `30c6be3abd8dcfd3e6096c828bad8c2f011238620f5369220bd60cfc82700933`; el notebook verifica la huella, 30.000 filas, identificadores únicos y etiqueta binaria.

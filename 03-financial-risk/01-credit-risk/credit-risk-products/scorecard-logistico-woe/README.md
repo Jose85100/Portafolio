@@ -2,6 +2,8 @@
 
 Construcción de un scorecard de probabilidad de incumplimiento: discretización por cuantiles, Weight of Evidence, Information Value, regresión logística y evaluación con AUC y KS en una muestra de prueba.
 
+**Aplicación con clientes reales:** [del scorecard a la decisión](observed-uci350/decision/README.md) convierte el modelo en una tarjeta de puntos y compara políticas de intervención por su valor esperado, con [memo para comité](observed-uci350/decision/MEMO_COMITE.md).
+
 ## Método y contrato
 
 Para cada bin \(b\), \(WoE_b=\log(\%good_b/\%bad_b)\), y \(IV=\sum_b(\%good_b-\%bad_b)WoE_b\). Sobre las variables transformadas se ajusta \(P(D=1\mid x)=\operatorname{logit}^{-1}(\beta_0+\beta^\top WoE(x))\). El suavizado de 0.5 evita divisiones por cero en esta demostración.

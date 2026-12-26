@@ -1,0 +1,22 @@
+variable,columna,atributo,woe,puntos
+Cupo,LIMIT_BAL,"Hasta 50,000",-0.5288,101
+Cupo,LIMIT_BAL,"50,000 a 100,000",-0.2091,106
+Cupo,LIMIT_BAL,"100,000 a 180,000",0.0922,111
+Cupo,LIMIT_BAL,"180,000 a 270,000",0.3721,116
+Cupo,LIMIT_BAL,"Más de 270,000",0.6707,121
+"Estado de pago, septiembre",PAY_0,Sin consumo o pagó todo,0.4429,120
+"Estado de pago, septiembre",PAY_0,Usa rotativo,0.6278,124
+"Estado de pago, septiembre",PAY_0,Atraso de 1 mes,-0.5928,96
+"Estado de pago, septiembre",PAY_0,Atraso de 2 meses o más,-2.1122,62
+"Estado de pago, agosto",PAY_2,Sin consumo o pagó todo,0.341,111
+"Estado de pago, agosto",PAY_2,Usa rotativo,0.3824,111
+"Estado de pago, agosto",PAY_2,Atraso de 1 mes,0.2298,110
+"Estado de pago, agosto",PAY_2,Atraso de 2 meses o más,-1.4938,107
+"Estado de pago, julio",PAY_3,Sin consumo o pagó todo,0.3757,113
+"Estado de pago, julio",PAY_3,Usa rotativo,0.2748,112
+"Estado de pago, julio",PAY_3,Atraso de 1 mes,-0.1596,109
+"Estado de pago, julio",PAY_3,Atraso de 2 meses o más,-1.3775,99
+"Estado de pago, junio",PAY_4,Sin consumo o pagó todo,0.3124,112
+"Estado de pago, junio",PAY_4,Usa rotativo,0.2261,112
+"Estado de pago, junio",PAY_4,Atraso de 1 mes,-0.1596,109
+"Estado de pago, junio",PAY_4,Atraso de 2 meses o más,-1.4351,98
