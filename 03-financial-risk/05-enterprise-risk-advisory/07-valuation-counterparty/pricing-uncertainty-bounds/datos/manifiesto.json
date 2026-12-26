@@ -1,0 +1,9 @@
+{
+  "fuente": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query",
+  "consultado_utc": "2026-12-24T14:29:18+00:00",
+  "filas_recibidas": 1644,
+  "filas_usadas": 1288,
+  "primera_subasta": "2010-01-12",
+  "ultima_subasta": "2026-10-08",
+  "sha256_csv": "cdc0c86082470b16008aeac187a45d2fc4f991adacd1b931cb117008931c5fb1"
+}

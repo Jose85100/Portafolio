@@ -1,0 +1,4 @@
+id,área,severidad,evidencia,condición
+N1,Desempeño,Media,El pronóstico central queda 23% por debajo del pico observado (3.68% frente a 4.77%).,"Fijar límites mirando también el percentil 95 de la banda, no solo la trayectoria central."
+N2,Solidez conceptual,Media,"El resultado depende del rezago: con 6 y 9 meses los signos no se sostienen. Los 12 meses se fijaron conociendo el ciclo 2022-2024, así que las pruebas históricas no son del todo ciegas.",Congelar la especificación y seguir su error con los datos que publique la SFC desde septiembre de 2026.
+N3,Escenarios,Media,"El severo lleva la TPM a 23.5%, por encima del máximo de la muestra (13.25%): el modelo extrapola.",Presentar el severo junto con el estrés inverso y no usarlo como pronóstico.
