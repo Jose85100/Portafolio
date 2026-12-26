@@ -48,4 +48,6 @@ Los datos sintéticos validan cálculos, no desempeño real. Verificar regulaci�
 
 ## Aplicación con datos públicos
 
-[Notebook ejecutado](aplicacion-spy-bid-ask.ipynb). Contiene fuente, controles, análisis y limitaciones; es un ejercicio acotado y no una validación institucional.
+[Dispersión de ofertas en subastas del Tesoro](aplicacion-dispersion-subastas-tesoro.ipynb): 1.288 subastas desde 2010, con precios que reproducen los oficiales y una tolerancia de valoración por plazo.
+
+[Cotizaciones de opciones SPY](aplicacion-spy-bid-ask.ipynb), captura del 12 de noviembre de 2026. Contiene fuente, controles, análisis y limitaciones; es un ejercicio acotado y no una validación institucional.
