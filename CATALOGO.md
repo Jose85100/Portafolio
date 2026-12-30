@@ -129,3 +129,25 @@ Cuando una aplicación use un proxy, su ficha definirá el constructo aproximado
 ## Otros proyectos
 
 - [JoseData](https://github.com/Jose85100/JoseData): ejercicios y proyectos de machine learning, econometría y optimización de portafolios.
+
+## Laboratorios adicionales de estimación y decisión
+
+| Laboratorio | Alcance y evidencia |
+| --- | --- |
+| [Aprendizaje causal con AIPW](01-economics-and-econometrics/04-econometrics/10-causal-ml-audit/) | ATE, evaluación de política fija, particiones por unidad y diagnóstico de soporte. [Notebook](01-economics-and-econometrics/04-econometrics/10-causal-ml-audit/laboratorio_aipw.ipynb) con un proceso simulado de efecto conocido. |
+| [Calibración de PD](03-financial-risk/01-credit-risk/credit-risk-products/pd-calibration-count-audit/) | Distribución Poisson binomial y contraste de conteos bajo independencia condicional. Incluye pruebas con probabilidades conocidas. |
+| [Arrepentimiento máximo](06-strategy-innovation-and-leadership/22-decision-minimax-regret/) | Selección entre acciones factibles en todos los escenarios, con empates y restricciones. Pruebas con valores hipotéticos. |
+
+Estas ampliaciones verifican procedimientos con ejemplos controlados. La validación empírica requiere datos observados, un diseño de identificación y una evaluación de dependencia acordes con cada aplicación.
+
+## Cobertura multidisciplinaria adicional
+
+| Línea | Laboratorio |
+| --- | --- |
+| Matemáticas | [Bisección con diagnóstico de convergencia](02-mathematics-statistics-and-quant/advanced-research/bracketed-root-diagnostics/) |
+| Estrategia cuantitativa | [Liquidez bajo estrés](04-quant-strategy-and-products/treasury-and-alm/06-liquidity-waterfall-stress/) |
+| Inteligencia artificial | [Predicción con abstención](05-artificial-intelligence-and-computational-systems/08-ai-reliability-security-and-governance/selective-prediction-audit/) |
+| Tecnología jurídica | [Verificación temporal de citas](07-legal-tech/03-validador-de-citas/bitemporal-citation-audit/) |
+| Proyectos insignia | [Caso integrado de liquidez y decisión](00-proyectos-insignia/05-validacion-decisiones-multidisciplinarias/) |
+
+El caso integrado combina dos motores con escenarios hipotéticos. Cada laboratorio documenta sus supuestos y límites. Las pruebas verifican el comportamiento del código con casos controlados.

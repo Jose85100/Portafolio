@@ -41,3 +41,7 @@ python3 -m unittest discover -s tests -v
 ```
 
 Los datos procesados ya están versionados, así que los notebooks corren sin descargar nada.
+
+## Caso integrado adicional
+
+[Liquidez y decisión bajo estrés](05-validacion-decisiones-multidisciplinarias/) combina una línea de fondeo con una regla de arrepentimiento máximo. Usa escenarios hipotéticos y conserva el detalle de caja, deuda y restricciones para cada alternativa.
