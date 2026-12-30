@@ -1,0 +1,50 @@
+name: Laboratorios causal, crédito y decisión
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '01-economics-and-econometrics/04-econometrics/10-causal-ml-audit/**'
+      - '03-financial-risk/01-credit-risk/credit-risk-products/pd-calibration-count-audit/**'
+      - '06-strategy-innovation-and-leadership/22-decision-minimax-regret/**'
+      - '.github/workflows/causal-risk-decision-labs.yml'
+      - 'requirements-research.txt'
+  pull_request:
+    paths:
+      - '01-economics-and-econometrics/04-econometrics/10-causal-ml-audit/**'
+      - '03-financial-risk/01-credit-risk/credit-risk-products/pd-calibration-count-audit/**'
+      - '06-strategy-innovation-and-leadership/22-decision-minimax-regret/**'
+      - '.github/workflows/causal-risk-decision-labs.yml'
+      - 'requirements-research.txt'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --requirement requirements-research.txt
+      - name: Pruebas de los tres laboratorios
+        run: |
+          python -m unittest discover -s 01-economics-and-econometrics/04-econometrics/10-causal-ml-audit/tests -v
+          python -m unittest discover -s 03-financial-risk/01-credit-risk/credit-risk-products/pd-calibration-count-audit/tests -v
+          python -m unittest discover -s 06-strategy-innovation-and-leadership/22-decision-minimax-regret/tests -v
+      - name: Ejecutar demostración sintética
+        run: python 01-economics-and-econometrics/04-econometrics/10-causal-ml-audit/benchmark.py
+      - name: Ejecutar notebook en Jupyter
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import nbformat
+          from nbclient import NotebookClient
+          path = Path("01-economics-and-econometrics/04-econometrics/10-causal-ml-audit/laboratorio_aipw.ipynb").resolve()
+          book = nbformat.read(path, as_version=4)
+          nbformat.validate(book)
+          NotebookClient(book, timeout=120, kernel_name="python3", resources={"metadata": {"path": str(path.parent)}}).execute()
+          PY

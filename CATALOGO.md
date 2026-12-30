@@ -129,3 +129,13 @@ Cuando una aplicación use un proxy, su ficha definirá el constructo aproximado
 ## Otros proyectos
 
 - [JoseData](https://github.com/Jose85100/JoseData): ejercicios y proyectos de machine learning, econometría y optimización de portafolios.
+
+## Laboratorios adicionales de estimación y decisión
+
+| Laboratorio | Alcance y evidencia |
+| --- | --- |
+| [Aprendizaje causal con AIPW](01-economics-and-econometrics/04-econometrics/10-causal-ml-audit/) | ATE, evaluación de política fija, particiones por unidad y diagnóstico de soporte. [Notebook](01-economics-and-econometrics/04-econometrics/10-causal-ml-audit/laboratorio_aipw.ipynb) con un proceso simulado de efecto conocido. |
+| [Calibración de PD](03-financial-risk/01-credit-risk/credit-risk-products/pd-calibration-count-audit/) | Distribución Poisson binomial y contraste de conteos bajo independencia condicional. Incluye pruebas con probabilidades conocidas. |
+| [Arrepentimiento máximo](06-strategy-innovation-and-leadership/22-decision-minimax-regret/) | Selección entre acciones factibles en todos los escenarios, con empates y restricciones. Pruebas con valores hipotéticos. |
+
+Estas ampliaciones verifican procedimientos con ejemplos controlados. La validación empírica requiere datos observados, un diseño de identificación y una evaluación de dependencia acordes con cada aplicación.
