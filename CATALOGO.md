@@ -139,3 +139,15 @@ Cuando una aplicación use un proxy, su ficha definirá el constructo aproximado
 | [Arrepentimiento máximo](06-strategy-innovation-and-leadership/22-decision-minimax-regret/) | Selección entre acciones factibles en todos los escenarios, con empates y restricciones. Pruebas con valores hipotéticos. |
 
 Estas ampliaciones verifican procedimientos con ejemplos controlados. La validación empírica requiere datos observados, un diseño de identificación y una evaluación de dependencia acordes con cada aplicación.
+
+## Cobertura multidisciplinaria adicional
+
+| Línea | Laboratorio |
+| --- | --- |
+| Matemáticas | [Bisección con diagnóstico de convergencia](02-mathematics-statistics-and-quant/advanced-research/bracketed-root-diagnostics/) |
+| Estrategia cuantitativa | [Liquidez bajo estrés](04-quant-strategy-and-products/treasury-and-alm/06-liquidity-waterfall-stress/) |
+| Inteligencia artificial | [Predicción con abstención](05-artificial-intelligence-and-computational-systems/08-ai-reliability-security-and-governance/selective-prediction-audit/) |
+| Tecnología jurídica | [Verificación temporal de citas](07-legal-tech/03-validador-de-citas/bitemporal-citation-audit/) |
+| Proyectos insignia | [Caso integrado de liquidez y decisión](00-proyectos-insignia/05-validacion-decisiones-multidisciplinarias/) |
+
+El caso integrado combina dos motores con escenarios hipotéticos. Cada laboratorio documenta sus supuestos y límites. Las pruebas verifican el comportamiento del código con casos controlados.
