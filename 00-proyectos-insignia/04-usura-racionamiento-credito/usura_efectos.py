@@ -18,8 +18,10 @@ import numpy as np
 import pandas as pd
 
 RAIZ = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(RAIZ))
 sys.path.insert(0, str(RAIZ / "03-caso-negocio-credito-digital"))
+from wald_conjunto import wald_conjunto  # noqa: E402
 from caso import usura_semanal  # noqa: E402
 from comun import tasas, usura  # noqa: E402
 
@@ -159,6 +161,11 @@ def estudio_eventos(s: pd.DataFrame, y: str, base: int = -1, cluster: str = "eve
     out = pd.DataFrame({"rel": [int(c[1:]) for c in X.columns], "coef": r.params.values, "se": r.std_errors.values})
     out = pd.concat([out, pd.DataFrame({"rel": [base], "coef": [0.0], "se": [0.0]})]).sort_values("rel").reset_index(drop=True)
     out.attrs["n"] = int(r.nobs)
+    # Store the full covariance in coefficient order for joint pretrend tests.
+    out.attrs["covarianza"] = {
+        str(int(a[1:])): {str(int(b[1:])): float(r.cov.loc[a, b]) for b in X.columns}
+        for a in X.columns
+    }
     return out
 
 
@@ -176,9 +183,20 @@ def did(s: pd.DataFrame, y: str, cluster: str = "evento", desde: int = 0, hasta:
             "celdas_control": int(d.loc[d["tratada"] == 0, "celda_evento"].nunique())}
 
 
-def prueba_tendencias(es: pd.DataFrame) -> dict:
-    """Wald conjunto (diagonal, conservador sin covarianzas) de que los coeficientes previos son cero."""
+def prueba_tendencias_diagonal_deprecada(es: pd.DataFrame) -> dict:
+    """[DEPRECATED] Aproximación diagonal histórica sin garantía conservadora."""
     from scipy import stats
     pre = es[(es["rel"] < -1)]
     chi = float(((pre["coef"] / pre["se"]) ** 2).sum())
     return {"chi2": chi, "gl": int(len(pre)), "p": float(1 - stats.chi2.cdf(chi, len(pre)))}
+
+
+def prueba_tendencias(es: pd.DataFrame) -> dict:
+    """Prueba Wald conjunta con la covarianza completa de los coeficientes previos."""
+    pre = es[es["rel"] < -1]
+    cov = es.attrs.get("covarianza")
+    if cov is None:
+        raise ValueError("Falta la covarianza completa; reestime con estudio_eventos.")
+    rel = [str(int(x)) for x in pre["rel"]]
+    matriz = [[cov[a][b] for b in rel] for a in rel]
+    return wald_conjunto(pre["coef"].to_numpy(), matriz)
