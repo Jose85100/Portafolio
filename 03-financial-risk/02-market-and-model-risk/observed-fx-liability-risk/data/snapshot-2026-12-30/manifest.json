@@ -1,0 +1,13 @@
+{
+  "source": "Superintendencia Financiera de Colombia, TRM",
+  "dataset": "https://www.datos.gov.co/d/32sa-8pi3",
+  "url": "https://www.datos.gov.co/resource/32sa-8pi3.json?%24select=valor%2Cvigenciadesde%2Cvigenciahasta&%24where=vigenciadesde+%3E%3D+%272018-01-01T00%3A00%3A00%27+AND+vigenciadesde+%3C+%272026-01-01T00%3A00%3A00%27&%24order=vigenciadesde+ASC&%24limit=5000",
+  "retrieved_utc": "2026-12-31T00:04:49.843885+00:00",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "transformations": "Fechas de vigencia a ISO día, valor numérico y orden ascendente.",
+  "files": {
+    "raw.json": "3f73557a1e9c5082e1d1b4685e83180f49937c889f02d1cb00ec9a2b217f08cc",
+    "trm.csv": "7e24814987f8d7dc238e5116f0bc833f75159d983d8a265d6664c253fbb9b88a"
+  }
+}

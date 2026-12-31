@@ -15,3 +15,7 @@ Equilibrios agregados, expectativas, política monetaria, dinámica no lineal y 
 - [Macro Forecast Combination](09-macro-forecast-combination/): formulación; falta un panel point-in-time de pronósticos históricos.
 
 Los companions observados validan transformaciones y resumen relaciones descriptivas sobre sus fuentes; no elevan a estimación empírica los protocolos ni los laboratorios controlados.
+
+## Aplicación con datos observados
+
+[Crédito y crecimiento en América Latina](10-credit-cycle-latam-observed/) compara pronósticos temporales con un panel WDI. Conserva respuestas originales, hashes y límites de disponibilidad histórica.

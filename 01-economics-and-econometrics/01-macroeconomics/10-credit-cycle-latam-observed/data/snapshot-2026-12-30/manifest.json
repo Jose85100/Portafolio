@@ -1,0 +1,43 @@
+{
+  "source": "World Bank, World Development Indicators",
+  "retrieved_utc": "2026-12-31T00:03:45.136369+00:00",
+  "license": "CC BY 4.0, subject to source-specific terms",
+  "terms": "https://data.worldbank.org/summary-terms-of-use",
+  "countries": [
+    "COL",
+    "BRA",
+    "CHL",
+    "MEX",
+    "PER",
+    "ECU"
+  ],
+  "years": [
+    2000,
+    2024
+  ],
+  "files": {
+    "raw/NY.GDP.MKTP.KD.ZG.json": {
+      "url": "https://api.worldbank.org/v2/country/COL;BRA;CHL;MEX;PER;ECU/indicator/NY.GDP.MKTP.KD.ZG?source=2&date=2000:2024&format=json&per_page=1000",
+      "sha256": "93bd4cb21d122307f7f03ac8f435155130bd7026f4cfda29dc2329ef6869879b",
+      "source_lastupdated": "2026-12-16"
+    },
+    "raw/FP.CPI.TOTL.ZG.json": {
+      "url": "https://api.worldbank.org/v2/country/COL;BRA;CHL;MEX;PER;ECU/indicator/FP.CPI.TOTL.ZG?source=2&date=2000:2024&format=json&per_page=1000",
+      "sha256": "d86af5cdd147e46fcdb46ae7d54b4ff25ace9a636a3ae24785b6f442c6b0059b",
+      "source_lastupdated": "2026-12-16"
+    },
+    "raw/FS.AST.PRVT.GD.ZS.json": {
+      "url": "https://api.worldbank.org/v2/country/COL;BRA;CHL;MEX;PER;ECU/indicator/FS.AST.PRVT.GD.ZS?source=2&date=2000:2024&format=json&per_page=1000",
+      "sha256": "453108369a170175a0ba1eff3ba322dcc71219d85452a01adb898ad00ccd73b9",
+      "source_lastupdated": "2026-12-16"
+    },
+    "raw/NE.GDI.TOTL.ZS.json": {
+      "url": "https://api.worldbank.org/v2/country/COL;BRA;CHL;MEX;PER;ECU/indicator/NE.GDI.TOTL.ZS?source=2&date=2000:2024&format=json&per_page=1000",
+      "sha256": "327d0b39eeafe8bd1bed88b1871daeee574e3a63eea5f0d454f6667df8577be6",
+      "source_lastupdated": "2026-12-16"
+    },
+    "panel.csv": {
+      "sha256": "41f8a3dae79f0cde619dd87d1a0c1f81ea9b53e0954126a538cf8eb4f0b83cde"
+    }
+  }
+}
