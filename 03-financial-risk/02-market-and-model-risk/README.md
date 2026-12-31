@@ -15,3 +15,7 @@ Validación y documentación de modelos, pruebas de estrés, análisis de sensib
 | [Guard Python contra underflow en ES](weighted-tail-underflow-guard/) | Detección NumPy, rechazo o fallback racional, flags de representabilidad y comparación con el baseline real. | Auditoría numérica · aplicación de cartera pendiente |
 
 Cada proyecto trae código ejecutable y evidencia correspondiente a su alcance. Las etiquetas distinguen experimentos de método, datos observados y validación de aplicación.
+
+## Aplicación con TRM observada
+
+[Pasivo en dólares](observed-fx-liability-risk/) compara VaR y ES históricos y normales, cobertura y dependencia de excedencias con datos de la SFC. Los ejemplos de exposición y forward son hipotéticos.
